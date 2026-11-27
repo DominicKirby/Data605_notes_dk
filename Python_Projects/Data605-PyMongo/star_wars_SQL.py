@@ -47,6 +47,7 @@ record = cursor.fetchone()
 
 
 def character_input():
+    """Inputting character names into the MySQL database characters table"""
     db = import_db()
     character_query = "INSERT IGNORE INTO characters (name) Values (%s)"
     characters = db.characters.find({}, {})
@@ -60,6 +61,7 @@ def character_input():
 
 
 def starships_input():
+    """Inputting starships name and model into the MySQL database starships table"""
     starships = import_starships()
 
     name_query = "INSERT IGNORE INTO starships (name, model) Values (%s, %s)"
@@ -77,11 +79,18 @@ def starships_input():
 
 
 def starships_characters_input():
+    """
+    Working through each non-empty pilot starship, finding the name and then the SQL ID,
+    then repeating for each pilot in the list to get a set of pilot ID's for each starship,
+    then appending both into the junction table.
+    """
     db = import_db()
     starships = import_starships()
     characters = db.characters.find({}, {})
 
     for starship in starships:
+
+        # Finding the starship ID's for each starship that SQL assigned
         if starship['pilots'] != []:
             starship_name = starship['name']
 
@@ -95,6 +104,7 @@ def starships_characters_input():
 
             starship_id = starship_row[0]
 
+            # Finding ID's for the pilots per starships
             for pilot in starship['pilots']:
                 pilot_data = requests.get(pilot).json()
                 pilot_name = pilot_data['name']
@@ -109,7 +119,6 @@ def starships_characters_input():
 
                 pilot_id = pilot_row[0]
 
-                # FIXED: Removed trailing comma (string) and corrected parameter order (character_id first, starship_id second)
                 junction_query = "INSERT IGNORE INTO character_starships (character_id, starship_id) VALUES (%s, %s)"
 
                 cursor.execute(junction_query, (pilot_id, starship_id))

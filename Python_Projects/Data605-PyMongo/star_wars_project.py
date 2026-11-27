@@ -2,6 +2,7 @@ import pymongo
 import requests
 
 def import_starships():
+     try:
         """Importing starships from API"""
         results = []
 
@@ -16,6 +17,8 @@ def import_starships():
                 results.append(starship)
 
         return results
+     except:
+         return None
 
 def import_db():
     try:

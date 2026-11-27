@@ -1,19 +1,9 @@
 from star_wars_project import import_db
 import requests
 
-# $eq
-# $gt
-# $gte
-# $in
-# $lt
-# $lte
-# $ne
-# $nin
-
 db = import_db()
 def data_checker():
     """Checks that the primary foreign relationship is working for the newly created database with pilot ObjectID's"""
-
     # Error handling
     try:
         # Pipeline to compare characters and starships keys
@@ -144,7 +134,7 @@ def imperial_or_sienar_starships():
 
         # Error handling
         try:
-            # Pipeline to check manufactur and model entries for Sienar Fleet Systems or Imperial containing entries
+            # Pipeline to check manufacture and model entries for Sienar Fleet Systems or Imperial containing entries
             imp_sienar_pipeline = [
                 {
                     "$match" : {

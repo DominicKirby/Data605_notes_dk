@@ -1,12 +1,12 @@
 from star_wars_project import *
 from querying import *
 
-starships = import_starships()
-
-db = import_db()
-if starships != None and db != None:
-    starships_replaced = replace_pilots(db, starships)
-    update_pilots(db, starships_replaced)
+# starships = import_starships()
+# db = import_db()
+#
+# if starships != None and db != None:
+#     starships_replaced = replace_pilots(db, starships)
+#     update_pilots(db, starships_replaced)
 
 print("Finding pilots who pilot > 1 starship.")
 print(find_multiple_pilots())

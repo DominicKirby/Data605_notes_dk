@@ -1,0 +1,5 @@
+[[Work/Week 7 (28.09)/Weekly Sessions/Monday|Monday]]
+[[Work/Week 7 (28.09)/Weekly Sessions/Tuesday|Tuesday]]
+[[Work/Week 7 (28.09)/Weekly Sessions/Wednesday|Wednesday]]
+[[Work/Week 7 (28.09)/Weekly Sessions/Thursday|Thursday]]
+[[Work/Week 7 (28.09)/Weekly Sessions/Friday|Friday]]

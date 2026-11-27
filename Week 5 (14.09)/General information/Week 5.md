@@ -1,0 +1,6 @@
+[[Work/Week 5 (14.09)/Weekly sessions/Monday|Monday]]
+[[Work/Week 5 (14.09)/Weekly sessions/Tuesday|Tuesday]]
+[[Work/Week 5 (14.09)/Weekly sessions/Wednesday|Wednesday]]
+[[Work/Week 5 (14.09)/Weekly sessions/Thursday|Thursday]]
+[[Work/Week 5 (14.09)/Weekly sessions/Friday|Friday]]
+[[AI session 5|AI session 5]]
