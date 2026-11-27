@@ -4,7 +4,5 @@
 
 This is a practice repository to add some course notes and organise into files.
 
-
-
-It will contain *course notes* and *SQL projects* completed throughout the time in the *Data605* Sparta course
+This repository contains all notes from the Data605 course and any projects.
 
